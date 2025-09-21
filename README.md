@@ -29,4 +29,5 @@
 
 ## &#x1f4c8; GitHub Stats
 [![R4ksai's GitHub Stats](https://github-readme-stats.vercel.app/api?username=r4ksai&hide=issues&count_private=true&show_icons=true&theme=tokyonight)](https://github.com/r4ksai/github-readme-stats)
+[![R4ksai's GitHub Stats](https://github-readme-stats.vercel.app/api/top-langs?username=r4ksai&layout=compact&count_private=true&show_icons=true&theme=tokyonight&locale=en)](https://github.com/r4ksai/github-readme-stats)
 
