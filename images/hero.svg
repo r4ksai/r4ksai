@@ -1,0 +1,105 @@
+<svg xmlns="http://www.w3.org/2000/svg"
+     width="1200" height="340" viewBox="0 0 1200 340"
+     role="img" aria-labelledby="title desc">
+  <title id="title">Sai Madhav — @r4ksai</title>
+  <desc id="desc">Full stack, PCB design, Linux and networking. A git commit graph flows as PCB traces into a chip labelled R4K, which drives an 8 by 8 LED dot-matrix display — a nod to the Git-Status-Display project.</desc>
+
+  <rect width="1200" height="340" rx="24" fill="#1a1b26"/>
+
+  <g id="title-block">
+    <text x="64" y="92" font-family="ui-monospace, SFMono-Regular, Menlo, monospace"
+          font-size="15" letter-spacing="4" fill="#7aa2f7">FULL STACK · PCB · LINUX · NETWORKING</text>
+
+    <text x="64" y="160" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif"
+          font-size="66" font-weight="800" fill="#c0caf5">Sai Madhav</text>
+
+    <text x="64" y="204" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif"
+          font-size="19" fill="#a9b1d6">I design PCBs and enclosures, build websites,</text>
+    <text x="64" y="232" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif"
+          font-size="19" fill="#a9b1d6">and keep Linux boxes and networks humming.</text>
+
+    <text x="64" y="280" font-family="ui-monospace, SFMono-Regular, Menlo, monospace"
+          font-size="14" fill="#565f89"><tspan fill="#7aa2f7">@r4ksai</tspan> · UTC+05:30 · macOS / Fedora / Debian</text>
+  </g>
+
+  <g id="project-proof">
+    <!-- commit-graph traces into the chip -->
+    <g stroke="#3b4261" stroke-width="2" fill="none">
+      <line x1="618" y1="130" x2="788" y2="130"/>
+      <line x1="618" y1="158" x2="788" y2="158"/>
+      <line x1="618" y1="186" x2="788" y2="186"/>
+      <line x1="662" y1="214" x2="788" y2="214"/>
+      <path d="M 648 112 C 668 112 668 130 688 130"/>
+      <path d="M 636 232 C 656 232 656 214 676 214"/>
+    </g>
+    <g id="commits">
+      <circle cx="632" cy="130" r="4.5" fill="#7aa2f7"/>
+      <circle cx="702" cy="130" r="4.5" fill="#7aa2f7"/>
+      <circle cx="762" cy="130" r="4.5" fill="#7dcfff"/>
+      <circle cx="660" cy="158" r="4.5" fill="#bb9af7"/>
+      <circle cx="730" cy="158" r="4.5" fill="#bb9af7"/>
+      <circle cx="646" cy="186" r="4.5" fill="#9ece6a"/>
+      <circle cx="716" cy="186" r="4.5" fill="#9ece6a"/>
+      <circle cx="774" cy="186" r="4.5" fill="#7dcfff"/>
+      <circle cx="676" cy="214" r="4.5" fill="#e0af68"/>
+      <circle cx="744" cy="214" r="4.5" fill="#e0af68"/>
+      <circle cx="648" cy="112" r="4" fill="#f7768e"/>
+      <circle cx="636" cy="232" r="4" fill="#f7768e"/>
+    </g>
+
+    <!-- chip pins, left and right -->
+    <g fill="#565f89">
+      <rect x="788" y="127" width="12" height="6" rx="2"/>
+      <rect x="788" y="155" width="12" height="6" rx="2"/>
+      <rect x="788" y="183" width="12" height="6" rx="2"/>
+      <rect x="788" y="211" width="12" height="6" rx="2"/>
+      <rect x="920" y="127" width="12" height="6" rx="2"/>
+      <rect x="920" y="155" width="12" height="6" rx="2"/>
+      <rect x="920" y="183" width="12" height="6" rx="2"/>
+      <rect x="920" y="211" width="12" height="6" rx="2"/>
+    </g>
+
+    <!-- SoC package -->
+    <rect x="800" y="106" width="120" height="128" rx="12" fill="#1f2335" stroke="#3b4261" stroke-width="2"/>
+    <circle cx="816" cy="122" r="4" fill="#565f89"/>
+    <text x="860" y="178" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, monospace"
+          font-size="26" font-weight="700" fill="#c0caf5">R4K</text>
+    <text x="860" y="202" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, monospace"
+          font-size="11" fill="#565f89">rev 2026</text>
+
+    <!-- traces to the LED matrix -->
+    <g stroke="#3b4261" stroke-width="2">
+      <line x1="932" y1="130" x2="975" y2="130"/>
+      <line x1="932" y1="158" x2="975" y2="158"/>
+      <line x1="932" y1="186" x2="975" y2="186"/>
+      <line x1="932" y1="214" x2="975" y2="214"/>
+    </g>
+
+    <!-- 8x8 dot-matrix module (Git-Status-Display) -->
+    <rect x="975" y="106" width="128" height="128" rx="10" fill="#1f2335" stroke="#3b4261" stroke-width="2"/>
+    <g id="matrix">
+      <g fill="#2a2f45">
+        <circle cx="990" cy="121" r="3.5"/><circle cx="1004" cy="121" r="3.5"/><circle cx="1018" cy="121" r="3.5"/><circle cx="1032" cy="121" r="3.5"/><circle cx="1046" cy="121" r="3.5"/><circle cx="1074" cy="121" r="3.5"/><circle cx="1088" cy="121" r="3.5"/>
+        <circle cx="990" cy="135" r="3.5"/><circle cx="1004" cy="135" r="3.5"/><circle cx="1032" cy="135" r="3.5"/><circle cx="1046" cy="135" r="3.5"/><circle cx="1060" cy="135" r="3.5"/><circle cx="1088" cy="135" r="3.5"/>
+        <circle cx="990" cy="149" r="3.5"/><circle cx="1018" cy="149" r="3.5"/><circle cx="1032" cy="149" r="3.5"/><circle cx="1060" cy="149" r="3.5"/><circle cx="1074" cy="149" r="3.5"/><circle cx="1088" cy="149" r="3.5"/>
+        <circle cx="1004" cy="163" r="3.5"/><circle cx="1018" cy="163" r="3.5"/><circle cx="1046" cy="163" r="3.5"/><circle cx="1074" cy="163" r="3.5"/><circle cx="1088" cy="163" r="3.5"/>
+        <circle cx="990" cy="177" r="3.5"/><circle cx="1004" cy="177" r="3.5"/><circle cx="1032" cy="177" r="3.5"/><circle cx="1046" cy="177" r="3.5"/><circle cx="1074" cy="177" r="3.5"/>
+        <circle cx="990" cy="191" r="3.5"/><circle cx="1018" cy="191" r="3.5"/><circle cx="1032" cy="191" r="3.5"/><circle cx="1060" cy="191" r="3.5"/><circle cx="1088" cy="191" r="3.5"/>
+        <circle cx="1004" cy="205" r="3.5"/><circle cx="1018" cy="205" r="3.5"/><circle cx="1046" cy="205" r="3.5"/><circle cx="1060" cy="205" r="3.5"/><circle cx="1074" cy="205" r="3.5"/><circle cx="1088" cy="205" r="3.5"/>
+        <circle cx="990" cy="219" r="3.5"/><circle cx="1004" cy="219" r="3.5"/><circle cx="1032" cy="219" r="3.5"/><circle cx="1074" cy="219" r="3.5"/><circle cx="1088" cy="219" r="3.5"/>
+      </g>
+      <g fill="#9ece6a">
+        <circle cx="1060" cy="121" r="3.5"/>
+        <circle cx="1018" cy="135" r="3.5"/><circle cx="1074" cy="135" r="3.5"/>
+        <circle cx="1004" cy="149" r="3.5"/><circle cx="1046" cy="149" r="3.5"/>
+        <circle cx="990" cy="163" r="3.5"/><circle cx="1060" cy="163" r="3.5"/>
+        <circle cx="1018" cy="177" r="3.5"/><circle cx="1088" cy="177" r="3.5"/>
+        <circle cx="1004" cy="191" r="3.5"/><circle cx="1046" cy="191" r="3.5"/><circle cx="1074" cy="191" r="3.5"/>
+        <circle cx="990" cy="205" r="3.5"/><circle cx="1032" cy="205" r="3.5"/>
+        <circle cx="1018" cy="219" r="3.5"/><circle cx="1060" cy="219" r="3.5"/><circle cx="1046" cy="219" r="3.5"/>
+      </g>
+    </g>
+    <text x="1039" y="256" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, monospace"
+          font-size="11" fill="#565f89">8×8×4</text>
+  </g>
+</svg>
