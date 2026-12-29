@@ -23,11 +23,16 @@ jobs:
       #
       # fail_on_error: a failed fetch fails the job instead of writing an error
       # card, so the last good cards stay in the repository.
+      #
+      # Cards that share a README row are kept the same height: line_height=24
+      # makes the stats card 165px tall like the six-language compact top
+      # languages card, and description_lines_count=2 fixes both pin cards at
+      # 140px regardless of description length.
       - name: Generate stats card
         uses: stats-organization/github-readme-stats-action@e867442cca6115477f84d4b8c37dc6f340df6dbe # v2.1.1
         with:
           card: stats
-          options: username=r4ksai&hide=issues&show_icons=true&theme=tokyonight
+          options: username=r4ksai&hide=issues&show_icons=true&theme=tokyonight&line_height=24
           path: images/cards/stats.svg
           token: ${{ secrets.STATS_TOKEN || github.token }}
           fail_on_error: true
@@ -45,7 +50,7 @@ jobs:
         uses: stats-organization/github-readme-stats-action@e867442cca6115477f84d4b8c37dc6f340df6dbe # v2.1.1
         with:
           card: pin
-          options: username=r4ksai&repo=Git-Status-Display&theme=tokyonight
+          options: username=r4ksai&repo=Git-Status-Display&theme=tokyonight&description_lines_count=2
           path: images/cards/pin-git-status-display.svg
           token: ${{ secrets.STATS_TOKEN || github.token }}
           fail_on_error: true
@@ -54,7 +59,7 @@ jobs:
         uses: stats-organization/github-readme-stats-action@e867442cca6115477f84d4b8c37dc6f340df6dbe # v2.1.1
         with:
           card: pin
-          options: username=r4ksai&repo=.dotfiles&theme=tokyonight
+          options: username=r4ksai&repo=.dotfiles&theme=tokyonight&description_lines_count=2
           path: images/cards/pin-dotfiles.svg
           token: ${{ secrets.STATS_TOKEN || github.token }}
           fail_on_error: true

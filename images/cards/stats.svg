@@ -1,8 +1,8 @@
 
       <svg
         width="467"
-        height="170"
-        viewBox="0 0 467 170"
+        height="165"
+        viewBox="0 0 467 165"
         fill="none"
         xmlns="http://www.w3.org/2000/svg"
         role="img"
@@ -144,7 +144,7 @@
         >
           
     <g data-testid="rank-circle"
-          transform="translate(390.5, 35)">
+          transform="translate(390.5, 32.5)">
         <circle class="rank-circle-rim" cx="-10" cy="8" r="40" />
         <circle class="rank-circle" cx="-10" cy="8" r="40" />
         <g class="rank-text">
@@ -171,7 +171,7 @@
         data-testid="stars"
       >4</text>
     </g>
-  </g><g transform="translate(0, 25)">
+  </g><g transform="translate(0, 24)">
     <g class="stagger" style="animation-delay: 600ms" transform="translate(25, 0)">
       
     <svg data-testid="icon" class="icon" viewBox="0 0 16 16" version="1.1" width="16" height="16">
@@ -186,7 +186,7 @@
         data-testid="commits"
       >37</text>
     </g>
-  </g><g transform="translate(0, 50)">
+  </g><g transform="translate(0, 48)">
     <g class="stagger" style="animation-delay: 750ms" transform="translate(25, 0)">
       
     <svg data-testid="icon" class="icon" viewBox="0 0 16 16" version="1.1" width="16" height="16">
@@ -201,7 +201,7 @@
         data-testid="prs"
       >0</text>
     </g>
-  </g><g transform="translate(0, 75)">
+  </g><g transform="translate(0, 72)">
     <g class="stagger" style="animation-delay: 900ms" transform="translate(25, 0)">
       
     <svg data-testid="icon" class="icon" viewBox="0 0 16 16" version="1.1" width="16" height="16">
