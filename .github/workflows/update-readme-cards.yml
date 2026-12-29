@@ -1,0 +1,72 @@
+name: Update README cards
+
+# Renders the GitHub stats cards embedded in README.md and commits them to
+# images/cards/, so the profile does not depend on a third-party stats host.
+
+on:
+  schedule:
+    # Daily, off the hour to avoid the scheduler's peak load.
+    - cron: "23 2 * * *"
+  workflow_dispatch:
+
+jobs:
+  update-cards:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v7
+
+      # token: STATS_TOKEN is an optional classic PAT (`repo` + `read:user`)
+      # that lets private repositories count towards the cards. Without it the
+      # workflow token is used and only public activity is shown.
+      #
+      # fail_on_error: a failed fetch fails the job instead of writing an error
+      # card, so the last good cards stay in the repository.
+      - name: Generate stats card
+        uses: stats-organization/github-readme-stats-action@e867442cca6115477f84d4b8c37dc6f340df6dbe # v2.1.1
+        with:
+          card: stats
+          options: username=r4ksai&hide=issues&show_icons=true&theme=tokyonight
+          path: images/cards/stats.svg
+          token: ${{ secrets.STATS_TOKEN || github.token }}
+          fail_on_error: true
+
+      - name: Generate top languages card
+        uses: stats-organization/github-readme-stats-action@e867442cca6115477f84d4b8c37dc6f340df6dbe # v2.1.1
+        with:
+          card: top-langs
+          options: username=r4ksai&layout=compact&theme=tokyonight
+          path: images/cards/top-langs.svg
+          token: ${{ secrets.STATS_TOKEN || github.token }}
+          fail_on_error: true
+
+      - name: Generate Git-Status-Display pin card
+        uses: stats-organization/github-readme-stats-action@e867442cca6115477f84d4b8c37dc6f340df6dbe # v2.1.1
+        with:
+          card: pin
+          options: username=r4ksai&repo=Git-Status-Display&theme=tokyonight
+          path: images/cards/pin-git-status-display.svg
+          token: ${{ secrets.STATS_TOKEN || github.token }}
+          fail_on_error: true
+
+      - name: Generate .dotfiles pin card
+        uses: stats-organization/github-readme-stats-action@e867442cca6115477f84d4b8c37dc6f340df6dbe # v2.1.1
+        with:
+          card: pin
+          options: username=r4ksai&repo=.dotfiles&theme=tokyonight
+          path: images/cards/pin-dotfiles.svg
+          token: ${{ secrets.STATS_TOKEN || github.token }}
+          fail_on_error: true
+
+      - name: Commit cards
+        run: |
+          git add images/cards
+          if git diff --cached --quiet; then
+            echo "Cards unchanged"
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "chore(readme): update stats cards"
+          git push
